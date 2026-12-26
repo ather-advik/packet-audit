@@ -18,6 +18,4 @@ with open("packets.jsonl", encoding="utf-8") as stream:
 
 Run `python -m unittest -v test_packet_audit.py` at the repository root.
 
-Sequence checks follow file order, so an out-of-order record is reported as a regression. This tool checks record structure and sequence continuity only; it does not authenticate packets, verify payload integrity, or establish that timestamps are synchronized.
-
-AI assistance contributed to parts of the implementation and documentation. Treat results as a diagnostic aid and review the input format for your system. See [LICENSE](LICENSE).
+Sequence checks follow file order, so an out-of-order record is reported as a regression. This tool checks record structure and sequence continuity only; it does not authenticate packets, verify payload integrity, or establish that timestamps are synchronized. Treat results as a diagnostic aid and review the input format for your system. See [LICENSE](LICENSE).
